@@ -215,7 +215,7 @@ local function profileTab()
   ui.sameLine(0, 4)
   if ui.button('Load from clipboard') then
     local n = config.import(ui.getClipboardText() or '')
-    message = n > 0 and ('Loaded ' .. n .. ' settings.') or 'The clipboard does not hold a Race Board profile.'
+    message = n > 0 and ('Loaded ' .. n .. ' settings.') or 'The clipboard does not hold an Advanced Leaderboard profile.'
   end
   ui.header('Start over')
   if ui.button(confirmReset and 'Click again to reset everything###reset' or 'Reset all settings###reset') then

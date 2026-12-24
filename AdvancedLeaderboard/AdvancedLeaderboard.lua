@@ -1,4 +1,4 @@
--- Race Board: customisable leaderboard for Assetto Corsa (CSP Lua app).
+-- Assetto Corsa Advanced Leaderboard (CSP Lua app).
 local config = require('src.config')
 local data = require('src.data')
 local demo = require('src.demo')

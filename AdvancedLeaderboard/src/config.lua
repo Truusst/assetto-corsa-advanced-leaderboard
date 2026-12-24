@@ -255,12 +255,14 @@ function M.export()
   for k in pairs(M.defaults) do lines[#lines + 1] = k .. '=' .. tostring(M.values[k]) end
   for k in pairs(base) do lines[#lines + 1] = 'colour.' .. k .. '=' .. M.toHex(M.colours[k]) end
   table.sort(lines)
-  return 'RaceBoard profile\n' .. table.concat(lines, '\n')
+  return 'AdvancedLeaderboard profile\n' .. table.concat(lines, '\n')
 end
 
 -- Reads an exported profile. Unknown or malformed lines are skipped. Returns how many settings were applied.
 function M.import(text)
-  if not tostring(text):find('^%s*RaceBoard profile') then return 0 end
+  -- The app was called RaceBoard up to version 1.2.
+  text = tostring(text)
+  if not text:find('^%s*AdvancedLeaderboard profile') and not text:find('^%s*RaceBoard profile') then return 0 end
   local count = 0
   for key, value in text:gmatch('([%w%.]+)=([^\r\n]*)') do
     -- Version 1.0 had one setting for all gaps.
