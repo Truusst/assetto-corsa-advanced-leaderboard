@@ -1,0 +1,27 @@
+# Built packages: made from the RaceBoard folder
+*.zip
+
+# Test previews and logs
+preview.html
+*.log
+*.tmp
+
+# Secrets and local settings
+.env
+.env.*
+*.pem
+*.key
+.claude/
+
+# Python test tooling
+__pycache__/
+*.pyc
+*.whl
+.venv/
+
+# Editor and system files
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
